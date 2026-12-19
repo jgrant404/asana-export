@@ -1,0 +1,12 @@
+# Exported data: never commit it
+asana-export/
+*.part
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# Local token files
+.env
